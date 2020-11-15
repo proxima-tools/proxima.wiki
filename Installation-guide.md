@@ -4,6 +4,8 @@
 *  Install the PROxIMA plugins from the update site: [`http://istvandavid.com/proxima`](http://istvandavid.com/proxima).
   * Uncheck "Group by category" during the installation.
 
+~~[Sharing MATLAB sessions](https://nl.mathworks.com/help/matlab/ref/matlab.engine.shareengine.html)~~
+
 # Developers
 
 ### Setting up the environment
@@ -28,3 +30,11 @@ This is required because the ```be.uantwerpen.msdl.proxima.modeling``` plugin de
 * Import the ```be.uantwerpen.msdl.proxima.modeling``` plugin into the runtime Eclipse. Develop the GUI functionality.
 * Set up a default runtime Eclipse in your runtime Eclipse and launch it.
 * Test the software.
+
+### ~~External dependencies~~
+
+~~Install [VIATRA 1.6.0](http://download.eclipse.org/viatra/updates/release).~~
+
+~~Install [Python3](https://www.python.org/download/releases/3.0/) and [SymPy](http://www.sympy.org) for  for symbolic inconsistency checking.~~
+
+~~Install Matlab/Simulink (last tested version: 2016b) and set up your environment for the Java API as described [here](https://nl.mathworks.com/help/matlab/matlab_external/setup-environment.html). (Typically, you'll only have to add ```matlabroot/bin/<arch>``` to your system environment variable, where ```<arch>``` is your computer architecture. For example, win64 for 64–bit Windows machines, maci64 on Macintosh, or glnxa64 on Linux.)~~
