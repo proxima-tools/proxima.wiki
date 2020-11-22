@@ -6,4 +6,5 @@ Welcome to the PROxIMA user manual.
 
 * Getting started
   * [List of supported representations](https://github.com/david-istvan/proxima/wiki/List-of-representations)
+  * [Project structure](https://github.com/david-istvan/proxima/wiki/Project-structure)
   * [Quickstart](https://github.com/david-istvan/proxima/wiki/Quickstart)
