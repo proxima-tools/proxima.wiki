@@ -4,7 +4,7 @@ This page contains instructions for installing the PROxIMA tool. Consult the [**
 
 *  Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-09-M2`](https://www.eclipse.org/downloads/packages/release/2020-09/m2/eclipse-modeling-tools).
 *  Install the PROxIMA plugins from the update site: [`http://istvandavid.com/proxima`](http://istvandavid.com/proxima).
-  * Uncheck "Group by category" during the installation.
+   *  Uncheck "Group by category" during the installation.
 
 ~~[Sharing MATLAB sessions](https://nl.mathworks.com/help/matlab/ref/matlab.engine.shareengine.html)~~
 
