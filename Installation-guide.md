@@ -1,4 +1,4 @@
-This page contains instructions for installing the PROxIMA tool. Consult the [**Users**](https://github.com/david-istvan/proxima/wiki/Installation-guide/_edit#users) section if you are using PROxIMA for modeling; and the [**Developers**](https://github.com/david-istvan/proxima/wiki/Installation-guide/_edit#developers) section if you are contributing to PROxIMA.
+This page contains instructions for installing the PROxIMA tool. Consult the [**Users**](https://github.com/david-istvan/proxima/wiki/Installation-guide#users) section if you are using PROxIMA for modeling; and the [**Developers**](https://github.com/david-istvan/proxima/wiki/Installation-guide#developers) section if you are contributing to PROxIMA.
 
 # Users
 
