@@ -1,3 +1,5 @@
+This page contains instructions for installing the PROxIMA tool. Consult the [**Users**](https://github.com/david-istvan/proxima/wiki/Installation-guide/_edit#users) section if you are using PROxIMA for modeling; and the [**Developers**](https://github.com/david-istvan/proxima/wiki/Installation-guide/_edit#developers) section if you are contributing to PROxIMA.
+
 # Users
 
 *  Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-09-M2`](https://www.eclipse.org/downloads/packages/release/2020-09/m2/eclipse-modeling-tools).
