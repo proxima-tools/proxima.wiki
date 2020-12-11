@@ -120,11 +120,11 @@ Process models and the FTG can be validated by right clicking on the canvas and 
 
 The recently created empty process will yield multiple errors:
 
-![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling16.png)
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/validation01.png)
 
 Adding an Initial node, an Activity, and a Final node will make this errors disappear after a new validation.
 
-![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling17.png)
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/validation02.png)
 
 Some new errors appear, which can be fixed by connecting the process, and typing the activity as discussed before.
 
