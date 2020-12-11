@@ -3,11 +3,11 @@ The following is the list of representations supported in the 0.2 version of PRO
 ### Process tree
 A single-level tree (i.e., a list) of processes in the project.
 
-### Process view
-A view on a single process instance. There can be multiple process views created within one project, typically one process view for each process instance.
-
 ### FTG view
 The view on the FTG.
+
+### Process view
+A view on a single process instance. There can be multiple process views created within one project, typically one process view for each process instance.
 
 ### Activity typing table and Object typing table
 Interactive editing tables of the activity-transformation, and object-formalism typing relationships, respectively.
