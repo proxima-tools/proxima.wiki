@@ -1,4 +1,4 @@
-The following is the list of representations supported in the 0.2 version of PROxIMA.
+PROxIMA supports multiple different formalisms (~languages) to model the process and its surroundings. The following is the list of representations supported in the 0.2 version of PROxIMA.
 
 ### Process tree
 A single-level tree (i.e., a list) of processes in the project.
