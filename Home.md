@@ -5,5 +5,5 @@ Welcome to the PROxIMA user manual.
 
 * Getting started
   * [Project structure](https://github.com/david-istvan/proxima/wiki/Project-structure)
-  * [List of representations](https://github.com/david-istvan/proxima/wiki/List-of-representations)
+  * [Representations (modeling languages)](https://github.com/david-istvan/proxima/wiki/List-of-representations)
   * [Editor settings](https://github.com/david-istvan/proxima/wiki/Editor-settings)
