@@ -30,9 +30,89 @@ In the _Model Explorer_, expand the `.processmodel` file. A set of representatio
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep05.png)
 
+# Modeling
 
-* Modeling
-  * Create new process
-  * Activities, objects, compound activities
-  * Transformations, formalisms
+## Creating a new process
+
+To start modeling processes, create a [Process tree](https://github.com/david-istvan/proxima/wiki/List-of-representations#process-tree) represenatation, and FTG representation.
+
+In the Process tree, create a new element, i.e., a new process instance by selecting the _Create New Element_ from the context menu.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling01.png)
+
+Give it a name and Finish.
+
+The new process will show up in the Model Explorer. The process-specific representations can be activated on it.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling02.png)
+
+Create a new Process View. A modeling canvas will open up, with a toolbar on the right. Let's model a simple process.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling03.png)
+
+Apart from the canvas, the newly created elements are showing up on the left side, in the Model Explorer too. Use the _Properties > Semantic_ view on the bottom to access the properties for the active elements on the canvas.
+
+## Modeling the FTG
+
+The FTG can be modeled either in the FTG view, or, alternatively, alongside the process. In order to achieve the latter, enable the _Formalisms_ layer in the process modeling view.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling04.png)
+
+The palette on the right side now shows FTG-specific elements too.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling05.png)
+
+Extend the previously modeled process by adding objects to it, and create a minimalistic FTG to type the process.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling06.png)
+
+Modifying the FTG in this view will obviously propagate the changes to the dedicated FTG view too.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling07.png)
+
+## Typing
+
+The reason to model the FTG alongside with the process, in one single view, is that the _Typed by_ relations can be defined only in the process view in a graphical form.
+
+There are two convenience views, however to help with this issue: the [Activity typing table and the Object typing table](https://github.com/david-istvan/proxima/wiki/List-of-representations#activity-typing-table-and-object-typing-table).
+
+Activate them on the _Process Model_. (Not on the Process view!)
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling08.png)
+
+You will see two tables with activities and objects in their rows, and transformations and formalisms in their columns, respectively. Move them around to a comfortable position.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling09.png)
+
+These tables are editing tables. That is, they allow to modify their content and express typing relationships this way. Let's extend the previous model by a new _trace model_ and corresponding _Trace formalism_.
+
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling10.png)
+
+Now define the typing between these two by clicking the `[process1._trace, trace]` cell in the Object typing table, and putting an `X` there.
+
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling11.png)
+
+The typing relation will be persisted and propagated to every view.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling12.png)
+
+## Compound activities
+
+There are three types of activities supported by PROxIMA. _Manual and automated activities_ are atomic ones, and always typed by transformations of the FTG. _Compound activities_ are abstractions of multiple, coupled activities, and are typed by processes. A process, is just a fairly large and complex transformation, after all. To represent sub-processes, compound activities can be used.
+
+Let's modify the model by introducing a compound activity. In order to properly type it, a new process instance will be required too. Create this in the Process Tree, presented in the first step of this tutorial. After creating the compound activity and the new process, the activity now can be typed by the process. This is currently achieved by clicking on the compound activity, and looking up its typing information in Properties > Semantic > Typed by.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling13.png)
+
+Now, double clicking the compound activity will open up the typing process' view. If there is no such view yet, the editor will suggest to create one.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling14.png)
+
+A new process view opens up automatically:
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling15.png)
+
+
 * Validation
