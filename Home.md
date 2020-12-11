@@ -8,3 +8,4 @@ Welcome to the PROxIMA user manual.
   * [Project structure](https://github.com/david-istvan/proxima/wiki/Project-structure)
   * [Representations (modeling languages)](https://github.com/david-istvan/proxima/wiki/List-of-representations)
   * [Editor settings](https://github.com/david-istvan/proxima/wiki/Editor-settings)
+  * [Validation rules](https://github.com/david-istvan/proxima/wiki/Validation-rules)
