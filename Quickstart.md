@@ -115,4 +115,17 @@ A new process view opens up automatically:
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling15.png)
 
 
-* Validation
+## Validation
+Process models and the FTG can be validated by right clicking on the canvas and selecting the _Validate diagram_ menu. Warnings and Errors are presented in the Problems view, if there are any.
+
+The recently created empty process will yield multiple errors:
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling16.png)
+
+Adding an Initial node, an Activity, and a Final node will make this errors disappear after a new validation.
+
+![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling17.png)
+
+Some new errors appear, which can be fixed by connecting the process, and typing the activity as discussed before.
+
+For a complete list of validation rules, consult [THIS](https://github.com/david-istvan/proxima/wiki/Validation-rules) page.
