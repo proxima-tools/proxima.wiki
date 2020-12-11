@@ -36,7 +36,7 @@ In the _Model Explorer_, expand the `.processmodel` file. A set of representatio
 
 To start modeling processes, create a [Process tree](https://github.com/david-istvan/proxima/wiki/List-of-representations#process-tree) represenatation, and FTG representation.
 
-In the Process tree, create a new element, i.e., a new process instance by selecting the _Create New Element_ from the context menu.
+In the Process tree, create a new element, i.e., a new process instance by selecting the _Create new Process_ from the context menu.
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling01.png)
 
