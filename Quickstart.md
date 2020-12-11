@@ -1,5 +1,10 @@
 The following quickstart guide walks you through the basic modeling scenarios of PROxIMA.
 
+Contents:
+* [Preparation](https://github.com/david-istvan/proxima/wiki/Quickstart#preparation)
+* [Modeling processes and the FTG](https://github.com/david-istvan/proxima/wiki/Quickstart#modeling)
+* [Validation](https://github.com/david-istvan/proxima/wiki/Quickstart#validation)
+
 # Preparation
 ## Creating the project
 PROxIMA was built with Eclipse Sirius. Therefore, to work with it, a Sirius Modeling project has to be created first. Switch to the _Modeling_ perspective of your Eclipse instance, and create a new _Sirius > Modeling project_. Give it a name and press _Finish_.
