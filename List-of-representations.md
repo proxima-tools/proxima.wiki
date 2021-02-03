@@ -1,12 +1,12 @@
 PROxIMA supports multiple different formalisms (~languages) to model the process and its surroundings. The following is the list of representations supported in the 0.2 version of PROxIMA.
 
 ### Process tree
-A single-level tree (i.e., a list) of processes in the project.
+A single-level tree (i.e., a list) of process models in the project.
 
 ### FTG view
 The view on the FTG.
 
-### Process view
+### Process Model view
 A view on a single process instance. There can be multiple process views created within one project, typically one process view for each process instance.
 
 ### Activity typing table and Object typing table
