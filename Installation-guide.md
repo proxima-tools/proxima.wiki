@@ -13,6 +13,8 @@ This page contains instructions for installing the PROxIMA tool. Consult the [**
 ### Setting up the environment
 
 * Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-09-M2`](https://www.eclipse.org/downloads/packages/release/2020-09/m2/eclipse-modeling-tools).
+* Install Xtext 2.24. (For the MWE2 support.)
+* Install Sirius 6.4.
 * Import the plugins from this repository's ```plugins``` folder.
 * Generate domain model code.
   *  Automated way: run the ```GenerateMetamodels.mwe2``` generator file in the ```models``` folder of the ```be.uantwerpen.msdl.proxima.metamodels``` plugin.
