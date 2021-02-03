@@ -30,7 +30,7 @@ Developing and testing new functionality is carried out on three levels: one bas
 This is required because the ```be.uantwerpen.msdl.proxima.modeling``` plugin depends on the ```be.uantwerpen.msdl.proxima.metamodels``` and ```be.uantwerpen.msdl.proxima.commons.bl``` plugins.
 
 * In the base Eclipse, close the ```be.uantwerpen.msdl.proxima.modeling``` plugin. Develop the metamodeling and back-end functionality.
-* Set up a default runtime Eclipse and launch it.
+* Set up a default runtime Eclipse and launch it. Make sure the Sirius plugins are included. (Then Validate + Add Required.)
 * Import the ```be.uantwerpen.msdl.proxima.modeling``` plugin into the runtime Eclipse. Develop the GUI functionality.
 * Set up a default runtime Eclipse in your runtime Eclipse and launch it.
 * Test the software.
