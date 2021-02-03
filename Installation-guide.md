@@ -2,7 +2,7 @@ This page contains instructions for installing the PROxIMA tool. Consult the [**
 
 # Users
 
-*  Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-09-M2`](https://www.eclipse.org/downloads/packages/release/2020-09/m2/eclipse-modeling-tools).
+*  Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-12-R`](https://www.eclipse.org/downloads/packages/release/2020-12/r/eclipse-modeling-tools).
 *  Install the PROxIMA plugins from the update site: [`https://raw.githubusercontent.com/proxima-tools/proxima-tools.github.io/main/updates/milestones/0.2.0M1`](https://raw.githubusercontent.com/proxima-tools/proxima-tools.github.io/main/updates/milestones/0.2.0M1).
    *  Uncheck "Group by category" during the installation.
 
@@ -12,7 +12,7 @@ This page contains instructions for installing the PROxIMA tool. Consult the [**
 
 ### Setting up the environment
 
-* Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-09-M2`](https://www.eclipse.org/downloads/packages/release/2020-09/m2/eclipse-modeling-tools).
+* Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-12-R`](https://www.eclipse.org/downloads/packages/release/2020-12/r/eclipse-modeling-tools).
 * Install Xtext 2.24. (For the MWE2 support.)
 * Install Sirius 6.4.
 * Import the plugins from this repository's ```plugins``` folder.
