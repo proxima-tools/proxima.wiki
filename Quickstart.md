@@ -36,13 +36,13 @@ In the _Model Explorer_, expand the `.proxima` file. A set of representations ar
 
 To start modeling processes, create a [Process tree](https://github.com/david-istvan/proxima/wiki/List-of-representations#process-tree) represenatation, and FTG representation.
 
-In the Process tree, create a new element, i.e., a new process instance by selecting the _Create new Process_ from the context menu.
+In the Process tree, create a new element, i.e., a new Process model by selecting the _Create new Process Model_ from the context menu.
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling01.png)
 
-Give it a name and Finish.
+Give it a name in the Properties > Semantic view. (If the Properties view is not open by default, go to Window > Show View > Other.., type "Properties", and select General > Properties. This is a standard Eclipse mechanism.
 
-The new process will show up in the Model Explorer. The process-specific representations can be activated on it.
+The new process model will show up in the Model Explorer. The process-specific representations can be activated on it.
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling02.png)
 
@@ -54,7 +54,7 @@ Apart from the canvas, the newly created elements are showing up on the left sid
 
 ## Modeling the FTG
 
-The FTG can be modeled either in the FTG view, or, alternatively, alongside the process. In order to achieve the latter, enable the _Formalisms_ layer in the process modeling view.
+The FTG can be modeled either in the FTG view, or, alternatively, alongside the process. In order to achieve the latter, enable the _Formalisms_ layer in the process modeling view. (Click the canvas to make the PROxIMA model the active element. The top menu will then show the button you need.)
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling04.png)
 
@@ -66,7 +66,7 @@ Extend the previously modeled process by adding objects to it, and create a mini
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling06.png)
 
-Modifying the FTG in this view will obviously propagate the changes to the dedicated FTG view too.
+Modifying the FTG in this view will obviously propagate the changes to the dedicated FTG view too. Just like you created the ProcessTree view, right click on the Proxima Model to create the FTG View under "New Representations".
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling07.png)
 
@@ -76,7 +76,7 @@ The reason to model the FTG alongside with the process, in one single view, is t
 
 There are two convenience views, however to help with this issue: the [Activity typing table and the Object typing table](https://github.com/david-istvan/proxima/wiki/List-of-representations#activity-typing-table-and-object-typing-table).
 
-Activate them on the _Process Model_. (Not on the Process view!)
+Activate them on the _Proxima Model_. (Not on the Process view!)
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling08.png)
 
@@ -89,7 +89,7 @@ These tables are editing tables. That is, they allow to modify their content and
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling10.png)
 
-Now define the typing between these two by clicking the `[process1._trace, trace]` cell in the Object typing table, and putting an `X` there.
+Now define the typing between these two by clicking the `[process1.transformationTrace, trace]` cell in the Object typing table, and putting an `X` there.
 
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/modeling11.png)
