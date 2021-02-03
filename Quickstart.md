@@ -16,7 +16,7 @@ The _Model Explorer_ on the right will show the minimal Sirius Modeling project 
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep02.png)
 
-In the _Models_ section, press _New_, and select the `processmodel` formalism.
+In the _Models_ section, press _New_, and select the `proxima` formalism.
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep03.png)
 
@@ -24,9 +24,9 @@ As a result, the PROxIMA representations will be listed in the _Representations_
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep04.png)
 
-To enable these, click on the _Process Modeling (disabled)_ element, and click _Enable_ on the right side.
+To enable these, click on the _PROxIMA (disabled)_ element, and click _Enable_ on the right side.
 
-In the _Model Explorer_, expand the `.processmodel` file. A set of representations are now ready to be used for modeling the process and its surroundings.
+In the _Model Explorer_, expand the `.proxima` file. A set of representations are now ready to be used for modeling the process and its surroundings.
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep05.png)
 
