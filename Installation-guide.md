@@ -3,7 +3,7 @@ This page contains instructions for installing the PROxIMA tool. Consult the [**
 # Users
 
 *  Download the latest supported Eclipse Modeling package: [`eclipse-modeling-2020-12-R`](https://www.eclipse.org/downloads/packages/release/2020-12/r/eclipse-modeling-tools).
-*  Install the PROxIMA plugins from the update site: [`https://raw.githubusercontent.com/proxima-tools/proxima-tools.github.io/main/updates/milestones/0.2.0M1`](https://raw.githubusercontent.com/proxima-tools/proxima-tools.github.io/main/updates/milestones/0.2.0M1).
+*  Install the PROxIMA plugins from the update site: [`https://raw.githubusercontent.com/proxima-tools/proxima-tools.github.io/main/updates/releases/0.2.0/r`](https://raw.githubusercontent.com/proxima-tools/proxima-tools.github.io/main/updates/releases/0.2.0/r).
    *  Uncheck "Group by category" during the installation.
 
 ~~[Sharing MATLAB sessions](https://nl.mathworks.com/help/matlab/ref/matlab.engine.shareengine.html)~~
