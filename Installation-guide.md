@@ -17,7 +17,7 @@ This page contains instructions for installing the PROxIMA tool. Consult the [**
 * Install Sirius 6.4.
 * Import the plugins from this repository's ```plugins``` folder.
 * Generate domain model code.
-  *  Automated way: run the ```GenerateMetamodels.mwe2``` generator file in the ```models``` folder of the ```be.uantwerpen.msdl.proxima.metamodels``` plugin.
+  *  Automated way: run the ```GenerateMetamodels.mwe2``` generator file in the ```models``` folder of the ```org.proxima.metamodels``` plugin.
   *  Manual way: use the ```processmodel.genmodel``` and ```enactment.genmodel``` generator models.
 
 ### Recommended development approach
@@ -27,11 +27,11 @@ Developing and testing new functionality is carried out on three levels: one bas
 * Runtime 1: Development of the Sirius GUI and closely related source code (extensions)
 * Runtime 2: Testing the tool
 
-This is required because the ```be.uantwerpen.msdl.proxima.modeling``` plugin depends on the ```be.uantwerpen.msdl.proxima.metamodels``` and ```be.uantwerpen.msdl.proxima.commons.bl``` plugins.
+This is required because the ```org.proxima.modeling``` plugin depends on the ```org.proxima.metamodels``` and ```org.proxima.commons.bl``` plugins.
 
-* In the base Eclipse, close the ```be.uantwerpen.msdl.proxima.modeling``` plugin. Develop the metamodeling and back-end functionality.
+* In the base Eclipse, close the ```org.proxima.modeling``` plugin. Develop the metamodeling and back-end functionality.
 * Set up a default runtime Eclipse and launch it. Make sure the Sirius plugins are included. (Then Validate + Add Required.)
-* Import the ```be.uantwerpen.msdl.proxima.modeling``` plugin into the runtime Eclipse. Develop the GUI functionality.
+* Import the ```org.proxima.modeling``` plugin into the runtime Eclipse. Develop the GUI functionality.
 * Set up a default runtime Eclipse in your runtime Eclipse and launch it.
 * Test the software.
 
