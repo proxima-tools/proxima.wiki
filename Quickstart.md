@@ -16,7 +16,7 @@ The _Model Explorer_ on the right will show the minimal Sirius Modeling project 
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep02.png)
 
-In the _Models_ section, press _New_, and select the `proxima` formalism.
+In the _Models_ section, press _New_, and select the `proxima` formalism. (The figure below is obsolete! The root metamodel previously called `processmodel` has been renamed to `proxima`.)
 
 ![](https://github.com/david-istvan/proxima/blob/master/doc/manual-figures/prep03.png)
 
