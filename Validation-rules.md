@@ -14,3 +14,5 @@ The following rules are used to determine the validity (well-formedness) of the 
 * Detached init node (Error)
 * Detached final node (Error)
 * Detached activity (Error)
+
+* Inconsistently typed object flow (Error)
